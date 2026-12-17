@@ -4866,6 +4866,11 @@
 - name: 서송이
   blog: https://songii00.github.io/
   github: https://github.com/songii00
+- name: 서승교
+  blog: https://godogha9man.tistory.com/
+  description: Java·JSP 실무 정리와 AI 도구 비교
+  rss: https://godogha9man.tistory.com/rss
+  github: https://github.com/96ssg
 - name: 서승호
   x: https://x.com/seosh81
   github: https://github.com/seosh81
