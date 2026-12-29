@@ -2366,6 +2366,11 @@
   github: https://github.com/KJunseo
   facebook: https://www.facebook.com/profile.php?id=100006999123503
   naver: https://blog.naver.com/max9106
+- name: 김준섭
+  blog: https://blog.qwer4.org/
+  rss: https://blog.qwer4.org/index.xml
+  description: 백엔드, 데이터베이스, 홈랩에서 막혔던 것을 그림과 함께 정리
+  github: https://github.com/jun-blaze
 - name: 김준성
   github: https://github.com/codertimo
   facebook: https://www.facebook.com/codertimo
