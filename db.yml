@@ -6824,6 +6824,11 @@
   gitlab: https://gitlab.com/ycy1766
   linkedin: https://www.linkedin.com/in/chanyeol-yoon-5b4363b5/
   facebook: https://www.facebook.com/chanyoul.yoon
+- name: 윤창원
+  blog: https://velog.io/@uiwwsw
+  rss: https://v2.velog.io/rss/@uiwwsw
+  description: 프론트엔드 팀 리딩, 테스트 자동화와 AI 개발 검증을 기록합니다.
+  github: https://github.com/uiwwsw
 - name: 윤청하
   blog: https://brunch.co.kr/@brunch4nrs
   rss: https://brunch.co.kr/rss/@@zav
